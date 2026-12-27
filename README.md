@@ -2,7 +2,7 @@
 
 I'm [Madelaine](https://madelainedalangin.com), a Computing Science student and backend/full-stack developer in Edmonton.
 
-I study at the University of Alberta, graduating in April 2027 with a minor in Spanish. I mostly build with Python, Django, and PostgreSQL. Before computer science, I spent eight years as a piping designer at Worley.
+I study at the University of Alberta, graduating in April 2027 with a minor in Spanish. I mostly build with Python. Before computer science, I spent eight years as a piping designer at Worley.
 
 I'm currently looking for Summer 2027 software engineering internships and 2027 new grad roles. I'm open to remote work in Canada or relocating to Vancouver, Toronto, or Calgary.
 
